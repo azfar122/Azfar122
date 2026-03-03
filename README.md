@@ -6,7 +6,7 @@
 ---
 
 ### 📌 **About Me**  
-With **2+ years of experience** in software engineering and project leadership, I specialize in delivering scalable Mobile applications and web applications. My expertise spans **full-stack development**, and **cross-functional collaboration**, with a focus on turning complex requirements into clean, maintainable code.  
+With **4+ years of experience** in software engineering and project leadership, I specialize in delivering scalable Mobile applications and web applications. My expertise spans **full-stack development**, and **cross-functional collaboration**, with a focus on turning complex requirements into clean, maintainable code.  
 
 **Key Strengths:**  
 ✅ **Technical Leadership**: Led remote teams across 3+ countries to deliver high-impact projects.   
