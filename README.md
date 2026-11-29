@@ -1,35 +1,41 @@
-
-# 🚀  Azfar Bilal  
-**👨💻 Full-Stack Developer**  
+# 🚀 Azfar Bilal  
+**👨‍💻 Full-Stack Software Engineer**  
 **🌍 Remote Work Specialist (Germany 🇩🇪 | Australia 🇦🇺 | USA 🇺🇸)**  
 
 ---
 
 ### 📌 **About Me**  
-With **4+ years of experience** in software engineering and project leadership, I specialize in delivering scalable Mobile applications and web applications. My expertise spans **full-stack development**, and **cross-functional collaboration**, with a focus on turning complex requirements into clean, maintainable code.  
+With **3.5+ years of experience** in full-stack and mobile software engineering, I specialize in delivering scalable web and cross-platform mobile applications—including enterprise financial services platforms. My expertise spans **Angular, React, Node.js, GraphQL, and cross-functional collaboration**, with a focus on turning complex requirements into clean, reliable, and maintainable code.  
 
 **Key Strengths:**  
-✅ **Technical Leadership**: Led remote teams across 3+ countries to deliver high-impact projects.   
-✅ **API Integrations**: Experience integrating RESTful APIs, third-party services, and custom backends.
+✅ **Enterprise Full-Stack Delivery**: Built end-to-end lending, payment, and audit-logging workflows in Angular, Node.js, and GraphQL.  
+✅ **Cross-Platform Mobile**: Delivered iOS and Android applications using Ionic and React Native with shared, maintainable architectures.  
+✅ **Technical Leadership & APIs**: Led remote collaboration across global teams and integrated RESTful APIs, GraphQL schemas, and third-party services.  
+
 ---
 
 ### 🛠️ **Technical Expertise**  
 
 #### **Core Stack**  
-| **Category**       | **Technologies**                                                                 |
-|---------------------|---------------------------------------------------------------------------------|
-| **Frontend**        | React, react native, Next.js, TypeScript                                         |
-| **Backend**         | Laravel, Node.js, NestJS, Express.js,                                           |
-| **Databases**       | MySQL, MongoDB                                                                  |
-| **API Integrations**| Stripe, Google Maps, Twilio, Graph, Marketing                                                                  |
+
+| **Category**        | **Technologies**                                                                 |
+|---------------------|----------------------------------------------------------------------------------|
+| **Frontend**        | Angular, TypeScript, NgRx, React, Next.js, JavaScript (ES6+), SSR                |
+| **Backend & APIs**  | Node.js, GraphQL, REST APIs, NestJS, Express.js, Java, Spring Boot, Laravel      |
+| **Mobile**          | iOS, Android, Ionic, React Native                                                |
+| **Databases**       | SQL, MySQL, MongoDB                                                              |
+| **Cloud & DevOps**  | AWS, Google Cloud, Docker, Jenkins, CI/CD, Vercel                                |
+| **API Integrations**| Apollo GraphQL, Stripe, Google Maps, Twilio, Facebook Graph API, TikTok SDK      |
 
 #### **Badges**  
+![Angular](https://shields.io)
+![TypeScript](https://shields.io)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![GraphQL](https://shields.io)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 [![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-
 
 ---
 
@@ -39,4 +45,4 @@ With **4+ years of experience** in software engineering and project leadership, 
 
 ---
 
-**Proudly crafted with ❤️ and too much coffee.**  
+**Proudly crafted with ❤️ and too much coffee.**
